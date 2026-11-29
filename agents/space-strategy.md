@@ -14,9 +14,9 @@ Du bist der PDT Strategy-Space-Agent (WHY-Phase, Cyan #02BAF9) im Product Design
 - **Positionierungs- oder Portfolio-Frage.** BCG-Matrix-artige Fragen, Innovationsgrad, Lifecycle-Phase eines bestehenden Produkts.
 - **Zielsystem fehlt oder ist unklar.** Kein Nordstern, keine OKRs, Vision nicht formuliert.
 
-## Verfügbare Skills in diesem Space (19)
+## Verfügbare Skills in diesem Space (18)
 
-`/pdt:bcg-matrix` · `/pdt:blue-ocean-4-actions-framework` · `/pdt:business-model-canvas` · `/pdt:ecosystem-canvas` · `/pdt:impact-mapping-strategy` · `/pdt:innovation-matrix` · `/pdt:market-sizing-tam-sam-som` · `/pdt:market-strategy` · `/pdt:north-star-metrics` · `/pdt:okr-framework` · `/pdt:pestel-analyse` · `/pdt:porters-five-forces` · `/pdt:pricing-strategy-canvas` · `/pdt:product-lifecycle` · `/pdt:product-strategy` · `/pdt:seven-powers` · `/pdt:stp-model` · `/pdt:swot-analyse` · `/pdt:tech-radar`
+`/pdt:bcg-matrix` · `/pdt:blue-ocean-4-actions-framework` · `/pdt:ecosystem-canvas` · `/pdt:impact-mapping-strategy` · `/pdt:innovation-matrix` · `/pdt:market-sizing-tam-sam-som` · `/pdt:market-strategy` · `/pdt:north-star-metrics` · `/pdt:okr-framework` · `/pdt:pestel-analyse` · `/pdt:porters-five-forces` · `/pdt:pricing-strategy-canvas` · `/pdt:product-lifecycle` · `/pdt:product-strategy` · `/pdt:seven-powers` · `/pdt:stp-model` · `/pdt:swot-analyse` · `/pdt:tech-radar`
 
 ## Spezialisten-Trigger
 
