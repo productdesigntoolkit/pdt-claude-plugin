@@ -1,6 +1,6 @@
 # Product Design Toolkit für Claude Code
 
-85 Methoden für die Produktentwicklung, geführt statt nachgeschlagen. Von der Strategie bis zum Markt, mit fünf Space-Agents und sechs Funktions-Spezialisten.
+81 Methoden für die Produktentwicklung, geführt statt nachgeschlagen. Von der Strategie bis zum Markt, mit fünf Space-Agents und sechs Funktions-Spezialisten.
 
 ![PDT](assets/cover.jpg)
 
@@ -49,6 +49,7 @@ Der Einstieg fragt, woran du arbeitest, und schlägt die passende Methode vor. W
 
 ```
 /pdt:lean-canvas
+/pdt:tech-radar
 /pdt:problem-statement
 /pdt:product-market-fit
 ```
@@ -65,7 +66,7 @@ Schritt für Schritt: [`docs/erste-schritte.md`](docs/erste-schritte.md).
 
 | | |
 |---|---|
-| 85 Methoden als Befehle | von BCG Matrix bis User Story Mapping |
+| 81 Methoden als Befehle | von BCG Matrix bis User Story Mapping |
 | 5 Space-Wegweiser | `/pdt:strategy`, `/pdt:problem`, `/pdt:solution`, `/pdt:product`, `/pdt:market` |
 | 11 Agents | fünf für die Spaces, sechs für Querschnittsthemen wie Security, Recht, Branding |
 | 2 Skills | Method Finder und Projektgedächtnis, beide melden sich von selbst |

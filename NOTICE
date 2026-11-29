@@ -4,7 +4,7 @@ NOTICE
 Product Design Toolkit
 Copyright (c) 2026 Ralph Hutter  ·  https://productdesigntoolkit.net
 
-Diese Sammlung bündelt 85 Methoden der digitalen Produktentwicklung.
+Diese Sammlung bündelt 81 Methoden der digitalen Produktentwicklung.
 Die redaktionelle Aufbereitung, also Struktur, Kurzanleitungen, Prompts und
 Dialogführung, steht unter CC BY-NC-SA 4.0 und stammt von Ralph Hutter.
 
@@ -87,17 +87,9 @@ Strategy Space
     W. Chan Kim, Renée Mauborgne · Blue Ocean Strategy: How to Create Uncontested Market Space and Make the Competition Irrelevant · 2005
     https://www.blueoceanstrategy.com/tools/four-actions-framework/
 
-  Business Model Canvas
-    Alexander Osterwalder, Yves Pigneur · Business Model Generation (Strategyzer Series) · 2010
-    https://www.strategyzer.com/library/the-business-model-canvas
-
   Ecosystem Canvas
     Marc Burkhalter · Allocentric Business Models. An Allocentric Business Model Ontology for the Orchestration of Value Co-Creation Using the Example of Financial Service Ecosystems · 2020
     https://cocreation.rocks/
-
-  Helmers 7 Powers
-    Hamilton Helmer · 7 Powers: The Foundations of Business Strategy · 2016
-    https://7powers.com/
 
   Impact Mapping (Strategy)
     Gojko Adzic · Impact Mapping: Making a Big Impact with Software Products and Projects · 2012
@@ -143,6 +135,10 @@ Strategy Space
     Industrie-Praxis (basiert auf Pichler, Cagan u.a.) · Etablierte Praxis aus Produktmanagement und strategischer Produktentwicklung
     https://www.romanpichler.com/blog/the-product-strategy-cycle/
 
+  Seven Powers
+    Hamilton Helmer · 7 Powers: The Foundations of Business Strategy · 2016
+    https://7powers.com/
+
   STP Model
     Philip Kotler · Marketing Management: Analysis, Planning, Implementation, and Control · 1967
     https://www.pearson.com/en-us/subject-catalog/p/marketing-management/
@@ -150,6 +146,14 @@ Strategy Space
   SWOT Analyse
     Albert Humphrey (Stanford Research Institute) — SWOT; Heinz Weihrich — TOWS-Matrix · Weihrich, "The TOWS Matrix — A Tool for Situational Analysis" (Long Range Planning) · 1960er (SWOT, Humphrey) / 1982 (TOWS, Weihrich)
     https://www.usfca.edu/fact/weihrich
+
+  Tech Radar
+    Thoughtworks Technology Advisory Board · Technology Radar · 2010
+    Publikation: «© Thoughtworks, Inc. All Rights Reserved». Das Werkzeug
+    Build Your Own Radar steht unter AGPL-3.0. Eigene Radare sind laut
+    Radar-FAQ ausdrücklich erwünscht. Übernommen ist hier das Format,
+    nicht der Inhalt einer Thoughtworks-Ausgabe.
+    https://www.thoughtworks.com/radar/faq
 
 Problem Space
 -------------
@@ -209,16 +213,6 @@ Problem Space
     Industrie-Praxis (UX-Community, NN Group) · Etablierte Praxis aus User Experience und Service Design
     https://www.nngroup.com/articles/journey-mapping-101/
 
-  Value Proposition Canvas — Customer Profile
-    Alexander Osterwalder, Yves Pigneur, Greg Bernarda, Alan Smith · Value Proposition Design (Strategyzer Series) · 2014
-    https://www.strategyzer.com/library/the-value-proposition-canvas
-
-  Value Proposition Jobs to be done
-    Clayton M. Christensen · 2016
-
-  Value Proposition Pains and Gains
-    Alexander Osterwalder & Yves Pigneur · 2014
-
 Solution Space
 --------------
 
@@ -273,10 +267,6 @@ Solution Space
   Usability Testing
     Jakob Nielsen · Usability Engineering · 1993
     https://www.nngroup.com/articles/usability-testing-101/
-
-  Value Proposition Canvas — Value Map
-    Alexander Osterwalder, Yves Pigneur, Greg Bernarda, Alan Smith · Value Proposition Design (Strategyzer Series) · 2014
-    https://www.strategyzer.com/library/the-value-proposition-canvas
 
 Product Space
 -------------
